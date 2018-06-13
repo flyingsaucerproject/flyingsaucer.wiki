@@ -1,1 +1,0 @@
-http://flyingsaucerproject.github.io/flyingsaucer/r8/guide/users-guide-R8.html
